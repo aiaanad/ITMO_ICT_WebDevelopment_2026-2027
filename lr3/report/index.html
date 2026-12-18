@@ -551,39 +551,6 @@
   
 </li>
         
-          <li class="md-nav__item">
-  <a href="#41-javascript" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Практическая работа 4.1 «Базовые конструкции JavaScript»
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#42-vuejs" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Практическая работа 4.2 «Введение во Vue.js»
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#43-cors" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Практическая работа 4.3 «Настройка CORS»
-      
-    </span>
-  </a>
-  
-</li>
-        
       </ul>
     </nav>
   
@@ -798,39 +765,6 @@
   
 </li>
         
-          <li class="md-nav__item">
-  <a href="#41-javascript" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Практическая работа 4.1 «Базовые конструкции JavaScript»
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#42-vuejs" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Практическая работа 4.2 «Введение во Vue.js»
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#43-cors" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Практическая работа 4.3 «Настройка CORS»
-      
-    </span>
-  </a>
-  
-</li>
-        
       </ul>
     </nav>
   
@@ -936,7 +870,7 @@
 
 
 
-<h1 id="3-django-django-rest-framework">ЛР3. Реализация серверной части приложения средствами Django и Django REST Framework¶</h1>
+<h1 id="3-django-django-rest-framework">ЛР3. Реализация серверной части приложения средствами Django и Django REST Framework</h1>
 <h2 id="_1">Цель работы</h2>
 <p>Овладеть практическими навыками по реализации REST API средствами Django REST Framework.</p>
 <p>Программное обеспечение: Python 3.12, Django 5, Django REST Framework (DRF), PostgreSQL.</p>
@@ -947,12 +881,6 @@
 <p>В интерактивном режиме <code>manage.py shell</code> импортированы модели и созданы тестовые данные: 7 автовладельцев, 6 автомобилей, 7 удостоверений и 12 записей о владении. Реализованы запросы фильтрации (по марке, имени, цвету и году владения) и агрегации (<code>Min</code>/<code>Max</code> дат, <code>Count</code> с группировкой через <code>values()</code>, сортировка с <code>distinct()</code>). По ходу работы учтены особенности модели: связь многие-ко-многим через промежуточную таблицу и автоматическое заполнение даты при создании записи.</p>
 <h3 id="32-django-rest-framework">Практическая работа 3.2 «Django REST Framework»</h3>
 <p>Изучены принципы REST, основные HTTP-методы и статус-коды, библиотека установлена в проект. Написаны сериализаторы: низкоуровневый <code>Serializer</code>, <code>ModelSerializer</code> и вложенные сериализаторы для связанных таблиц. Представления сначала реализованы на <code>APIView</code>, затем переписаны на generic-классы (<code>ListAPIView</code>, <code>CreateAPIView</code>, <code>UpdateAPIView</code>, <code>DestroyAPIView</code>), что заметно сократило код. В практическом задании реализованы CRUD-эндпоинты для воинов: списки с профессиями и скилами, получение по id, редактирование и удаление. Работа эндпоинтов проверена через browseable API и DevTools.</p>
-<h3 id="41-javascript">Практическая работа 4.1 «Базовые конструкции JavaScript»</h3>
-<p>Изучены основные конструкции языка: переменные и типы, операторы, условия и циклы, функции, массивы, события DOM и асинхронная загрузка данных. Итогом стала страница со списком воинов: поиск по имени, форма добавления с валидацией и загрузка данных из <code>warriors.json</code> через Fetch API на локальном HTTP-сервере.</p>
-<h3 id="42-vuejs">Практическая работа 4.2 «Введение во Vue.js»</h3>
-<p>Создан проект генератором <code>npm create vue@latest</code> с Vue Router, установлены Axios и зависимости. Изучена структура компонента (template, script, style) и разделение проекта на <code>views</code> и <code>components</code>, создан первый компонент с маршрутом <code>/hi</code>. Поднят локальный backend на Django REST Framework и реализованы три компонента: <code>Warriors.vue</code> с GET-запросом в <code>mounted()</code>, <code>WarriorForm.vue</code> с POST через <code>@submit.prevent</code> и событием <code>created</code>, <code>WarriorList.vue</code> с выводом через <code>props</code> и <code>v-for</code>. Настроен маршрут <code>/warriors</code>, проверено, что после успешного POST (201) список обновляется повторным GET (200). В конце работы подключён Vuetify и приложение обёрнуто в <code>v-app</code>/<code>v-main</code>.</p>
-<h3 id="43-cors">Практическая работа 4.3 «Настройка CORS»</h3>
-<p>При запросе к API Django из приложения Vue возникла ошибка <code>blocked by CORS policy</code>, что и определило цель работы. Установлен пакет <code>django-cors-headers</code>: добавлено приложение <code>corsheaders</code>, <code>CorsMiddleware</code> размещён выше <code>CommonMiddleware</code>, задан <code>CORS_ALLOWED_ORIGINS</code> с origin клиента. В DevTools проверены заголовок <code>Access-Control-Allow-Origin</code> и предварительный запрос OPTIONS для POST-запроса с JSON-телом.</p>
 <h2 id="_4">Ход работы</h2>
 <h3 id="_5">Подготовка окружения</h3>
 <p>В рамках подготовки к работе внутри папки <code>laboratory_work_3</code> было создано виртуальное окружение, в которое были установлены Django 5.2, djangorestframework, Djoser, django-filter и psycopg2 для работы с PostgreSQL. В <code>settings.py</code> были подключены база данных, <code>rest_framework</code>, <code>djoser</code>, <code>corsheaders</code> и <code>django_filters</code>. В итоге проект состоит из одного приложения <code>shop</code>, модели которого описывают предметную область «Типография».</p>
